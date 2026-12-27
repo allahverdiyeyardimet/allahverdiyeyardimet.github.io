@@ -6,7 +6,7 @@
 // ---------- TRANSLATIONS ----------
 const I18N = {
   az: {
-    "hero.title":        "Sizdən xahiş edirik: Allahverdinin yaşamasına kömək edin.",
+    "hero.title":        "Bir ana kimi yalvarıram: oğlum Allahverdinin həyatını xilas etməyə kömək edin.",
     "hero.badge":        "Təcili yardım kampaniyası",
     "cta.donate":        "Yardım et",
     "cta.story":         "Hekayəni oxu",
@@ -35,7 +35,7 @@ const I18N = {
     "docs.title":        "Rəsmi Sənədlər",
     "docs.caption":      "Böyütmək üçün şəklin üzərinə basın.",
 
-    "donate.caption":    "Xahiş edirik, biganə qalmayın. Hər köməyə görə minnətdarıq.",
+    "donate.caption":    "Xahiş edirəm, biganə qalmayın. Hər köməyə görə minnətdaram. — Rzalı Gülayə, Allahverdinin anası",
     "donate.copy":       "Kopyala",
     "donate.copied":     "Kopyalandı",
 
@@ -52,7 +52,7 @@ const I18N = {
   },
 
   tr: {
-    "hero.title":        "Sizden rica ediyoruz: Allahverdi'nin yaşamasına yardım edin.",
+    "hero.title":        "Bir anne olarak yalvarıyorum: oğlum Allahverdi'nin hayatını kurtarmaya yardım edin.",
     "hero.badge":        "Acil yardım kampanyası",
     "cta.donate":        "Yardım et",
     "cta.story":         "Hikayeyi oku",
@@ -81,7 +81,7 @@ const I18N = {
     "docs.title":        "Resmi Belgeler",
     "docs.caption":      "Büyütmek için görsele tıklayın.",
 
-    "donate.caption":    "Lütfen kayıtsız kalmayın. Her yardım için minnettarız.",
+    "donate.caption":    "Lütfen kayıtsız kalmayın. Her yardım için minnettarım. — Rzalı Gülayə, Allahverdi'nin annesi",
     "donate.copy":       "Kopyala",
     "donate.copied":     "Kopyalandı",
 
@@ -98,7 +98,7 @@ const I18N = {
   },
 
   ru: {
-    "hero.title":        "Просим вас: помогите Аллахверди выжить.",
+    "hero.title":        "Как мать, умоляю вас: помогите спасти жизнь моего сына Аллахверди.",
     "hero.badge":        "Срочная кампания помощи",
     "cta.donate":        "Помочь",
     "cta.story":         "Читать историю",
@@ -127,7 +127,7 @@ const I18N = {
     "docs.title":        "Официальные документы",
     "docs.caption":      "Нажмите на изображение, чтобы увеличить.",
 
-    "donate.caption":    "Пожалуйста, не оставайтесь равнодушными. Благодарим за любую помощь.",
+    "donate.caption":    "Пожалуйста, не оставайтесь равнодушными. Благодарю за любую помощь. — Рзалы Гюлая, мама Аллахверди",
     "donate.copy":       "Копировать",
     "donate.copied":     "Скопировано",
 
@@ -144,7 +144,7 @@ const I18N = {
   },
 
   en: {
-    "hero.title":        "We are asking you: please help Allahverdi live.",
+    "hero.title":        "As a mother, I am begging you: help save the life of my son Allahverdi.",
     "hero.badge":        "Urgent fundraising campaign",
     "cta.donate":        "Donate",
     "cta.story":         "Read the story",
@@ -173,7 +173,7 @@ const I18N = {
     "docs.title":        "Official Documents",
     "docs.caption":      "Click the image to enlarge.",
 
-    "donate.caption":    "Please do not stay indifferent. We are grateful for any help.",
+    "donate.caption":    "Please do not stay indifferent. I am grateful for any help. — Gulaya Rzali, Allahverdi's mother",
     "donate.copy":       "Copy",
     "donate.copied":     "Copied",
 
