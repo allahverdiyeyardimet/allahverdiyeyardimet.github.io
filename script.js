@@ -17,13 +17,13 @@ const I18N = {
     "wa.bubble":         "Ailə ilə əlaqə saxla",
 
     "story.title":       "Allahverdinin hekayəsi",
-    "story.quote": "Bu balaca uşaq hələ həyatın nə olduğunu belə tam anlamadan ölüm-qalım mübarizəsi verir…",
+    "story.quote": "Bu balaca uşaq hələ həyatın nə olduğunu belə tam anlamadan ölüm qalım mübarizəsi verir…",
     "story.h1": "Diaqnoz",
     "story.p1": "Allahverdi Aplastik Anemiya xəstəliyindən əziyyət çəkir. Onun gözləri yaşamaq istəyir… amma bədəni buna güc tapmır…",
     "story.h2": "Nə lazımdır",
     "story.p2": "Həkimlər deyir ki, onun yaşaması üçün təcili sümük iliyi əməliyyatı lazımdır… Vaxt isə çox azdır…",
     "story.h3": "Necə kömək etmək olar",
-    "story.p3": "8 ildir ailəsi Bakıda müalicə üçün mübarizə aparır. Evlərini, var-dövlətlərini, əllərində nə varsa satıblar. Sadəcə bir arzuları qalıb: övladlarının yaşaması. Bu gün isə onların gücü tükənib və sizə üz tutublar. Sizin bir yardımınız bir ananın göz yaşını dayandıra, kiçik bir dəstəyiniz bir uşağa yenidən nəfəs verə bilər.",
+    "story.p3": "8 ildir ailəsi Bakıda müalicə üçün mübarizə aparır. Evlərini, var dövlətlərini, əllərində nə varsa satıblar. Sadəcə bir arzuları qalıb: övladlarının yaşaması. Bu gün isə onların gücü tükənib və sizə üz tutublar. Sizin bir yardımınız bir ananın göz yaşını dayandıra, kiçik bir dəstəyiniz bir uşağa yenidən nəfəs verə bilər.",
 
     "condition.title":   "Tibbi Vəziyyət",
     "condition.nameTitle": "Allahverdi",
@@ -35,7 +35,7 @@ const I18N = {
     "docs.title":        "Rəsmi Sənədlər",
     "docs.caption":      "Böyütmək üçün şəklin üzərinə basın.",
 
-    "donate.caption":    "Xahiş edirəm, biganə qalmayın. Hər köməyə görə minnətdaram. — Rzalı Gülayə, Allahverdinin anası",
+    "donate.caption":    "Xahiş edirəm, biganə qalmayın. Hər köməyə görə minnətdaram.<br><strong class='mom-name'>Rzalı Gülayə</strong>, Allahverdinin anası",
     "donate.copy":       "Kopyala",
     "donate.copied":     "Kopyalandı",
 
@@ -81,7 +81,7 @@ const I18N = {
     "docs.title":        "Resmi Belgeler",
     "docs.caption":      "Büyütmek için görsele tıklayın.",
 
-    "donate.caption":    "Lütfen kayıtsız kalmayın. Her yardım için minnettarım. — Rzalı Gülayə, Allahverdi'nin annesi",
+    "donate.caption":    "Lütfen kayıtsız kalmayın. Her yardım için minnettarım.<br><strong class='mom-name'>Rzalı Gülayə</strong>, Allahverdi'nin annesi",
     "donate.copy":       "Kopyala",
     "donate.copied":     "Kopyalandı",
 
@@ -111,11 +111,11 @@ const I18N = {
     "story.title":       "История Аллахверди",
     "story.quote": "Этот маленький ребёнок, ещё не успев понять, что такое жизнь, борется за неё…",
     "story.h1": "Диагноз",
-    "story.p1": "Диагноз Аллахверди — апластическая анемия. Глаза ребёнка хотят жить… но у организма не хватает сил…",
+    "story.p1": "У Аллахверди апластическая анемия. Глаза ребёнка хотят жить… но у организма не хватает сил…",
     "story.h2": "Что нужно",
     "story.p2": "Врачи говорят, что ради спасения жизни срочно нужна операция на костном мозге… А времени очень мало…",
     "story.h3": "Как помочь",
-    "story.p3": "Уже 8 лет семья борется за лечение в Баку. Они продали дом, имущество — всё, что у них было. Осталась одна мечта: чтобы их ребёнок жил. Сегодня их силы на исходе, и они обращаются к вам. Ваша помощь может остановить слёзы матери, а даже небольшая поддержка — снова дать ребёнку дышать.",
+    "story.p3": "Уже 8 лет семья борется за лечение в Баку. Они продали дом, имущество, всё, что у них было. Осталась одна мечта: чтобы их ребёнок жил. Сегодня их силы на исходе, и они обращаются к вам. Ваша помощь может остановить слёзы матери, а даже небольшая поддержка может снова дать ребёнку дышать.",
 
     "condition.title":   "Медицинское состояние",
     "condition.nameTitle": "Аллахверди",
@@ -127,7 +127,7 @@ const I18N = {
     "docs.title":        "Официальные документы",
     "docs.caption":      "Нажмите на изображение, чтобы увеличить.",
 
-    "donate.caption":    "Пожалуйста, не оставайтесь равнодушными. Благодарю за любую помощь. — Рзалы Гюлая, мама Аллахверди",
+    "donate.caption":    "Пожалуйста, не оставайтесь равнодушными. Благодарю за любую помощь.<br><strong class='mom-name'>Рзалы Гюлая</strong>, мама Аллахверди",
     "donate.copy":       "Копировать",
     "donate.copied":     "Скопировано",
 
@@ -173,7 +173,7 @@ const I18N = {
     "docs.title":        "Official Documents",
     "docs.caption":      "Click the image to enlarge.",
 
-    "donate.caption":    "Please do not stay indifferent. I am grateful for any help. — Gulaya Rzali, Allahverdi's mother",
+    "donate.caption":    "Please do not stay indifferent. I am grateful for any help.<br><strong class='mom-name'>Gulaya Rzali</strong>, Allahverdi's mother",
     "donate.copy":       "Copy",
     "donate.copied":     "Copied",
 

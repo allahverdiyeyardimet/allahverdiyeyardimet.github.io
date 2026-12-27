@@ -40,6 +40,41 @@
     document.addEventListener("DOMContentLoaded", render);
   })();
   </script>
+  <!-- Temporary countdown: the site opens at OPENS_AT. Local preview skips it unless ?gate is in the URL. -->
+  <script>
+  (function () {
+    const OPENS_AT = new Date("2026-12-28T01:41:18+04:00").getTime();
+    const local = ["localhost", "127.0.0.1"].includes(location.hostname) && !location.search.includes("gate");
+    if (local || Date.now() >= OPENS_AT || !window.PAID_UNTIL) return;
+
+    const MSG = { az: "Sayt yenilənir", tr: "Site yenileniyor", ru: "Сайт обновляется", en: "The site is being updated" };
+    let lang = "az";
+    try { if (MSG[localStorage.getItem("lang")]) lang = localStorage.getItem("lang"); } catch (e) {}
+
+    function render() {
+      document.documentElement.lang = lang;
+      document.documentElement.innerHTML =
+        '<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">' +
+        '<meta name="robots" content="noindex"><title>' + MSG[lang] + '</title>' +
+        '<style>body{margin:0;min-height:100vh;box-sizing:border-box;padding:24px;display:flex;flex-direction:column;' +
+        'align-items:center;justify-content:center;text-align:center;background:#e6ede3;color:#3a2418;' +
+        'font:600 1.25rem/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}' +
+        'p{margin:0 0 12px}#left{font-size:4.5rem;font-weight:700;color:#a63d17;font-variant-numeric:tabular-nums}</style></head>' +
+        '<body><p>' + MSG[lang] + '</p><div id="left" role="timer"></div></body>';
+      tick();
+    }
+    function tick() {
+      const s = Math.max(0, Math.ceil((OPENS_AT - Date.now()) / 1000));
+      if (!s) { clearInterval(timer); location.reload(); return; }
+      const el = document.getElementById("left");
+      if (el) el.textContent = String(Math.floor(s / 60)).padStart(2, "0") + ":" + String(s % 60).padStart(2, "0");
+    }
+    const timer = setInterval(tick, 250);
+    try { window.stop(); } catch (e) {}
+    render();
+    document.addEventListener("DOMContentLoaded", render);
+  })();
+  </script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="Allahverdinin sümük iliyi əməliyyatı üçün yardım kampaniyası." />
   <title>Allahverdi | Yardım Kampaniyası</title>
@@ -52,7 +87,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Literata:opsz,wght@7..72,500;7..72,600&family=Onest:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
 
-  <link rel="stylesheet" href="style.css?v=54" />
+  <link rel="stylesheet" href="style.css?v=56" />
 
 </head>
 <body>
@@ -84,14 +119,14 @@
       <div class="hero-inner">
         <h1 class="hero-title" data-i18n="hero.title">Bir ana kimi yalvarıram: oğlum Allahverdinin həyatını xilas etməyə kömək edin.</h1>
 
-        <p class="hero-holder" data-i18n="donate.caption">Xahiş edirəm, biganə qalmayın. Hər köməyə görə minnətdaram. — Rzalı Gülayə, Allahverdinin anası</p>
+        <p class="hero-holder" data-i18n="donate.caption">Xahiş edirəm, biganə qalmayın. Hər köməyə görə minnətdaram.<br><strong class='mom-name'>Rzalı Gülayə</strong>, Allahverdinin anası</p>
         <ul class="hero-cards" id="donate">
           <li class="hero-card">
-            <div><span class="hero-card-bank">Kapital Bank</span><span class="hero-card-number">4169 7386 6149 5709</span></div>
+            <div><span class="hero-card-bank">Kapital Bank</span><span class="hero-card-number">4169 7386 6149 5709</span><span class="hero-card-holder">Rzalı Gülayə</span></div>
             <button class="btn-copy" type="button" data-copy="4169738661495709"><span class="btn-copy-label" data-i18n="donate.copy">Kopyala</span></button>
           </li>
           <li class="hero-card">
-            <div><span class="hero-card-bank">ABB</span><span class="hero-card-number">5522 0993 7873 3570</span></div>
+            <div><span class="hero-card-bank">ABB</span><span class="hero-card-number">5522 0993 7873 3570</span><span class="hero-card-holder">Rzalı Gülayə</span></div>
             <button class="btn-copy" type="button" data-copy="5522099378733570"><span class="btn-copy-label" data-i18n="donate.copy">Kopyala</span></button>
           </li>
         </ul>
@@ -122,7 +157,7 @@
     <div class="container story-grid">
       <div class="story-content">
         <h2 class="section-title" data-i18n="story.title">Allahverdinin hekayəsi</h2>
-        <blockquote class="story-quote" data-i18n="story.quote">Bu balaca uşaq hələ həyatın nə olduğunu belə tam anlamadan ölüm-qalım mübarizəsi verir…</blockquote>
+        <blockquote class="story-quote" data-i18n="story.quote">Bu balaca uşaq hələ həyatın nə olduğunu belə tam anlamadan ölüm qalım mübarizəsi verir…</blockquote>
           <div class="story-part">
             <h3 data-i18n="story.h1">Diaqnoz</h3>
             <p data-i18n="story.p1">Allahverdi Aplastik Anemiya xəstəliyindən əziyyət çəkir. Onun gözləri yaşamaq istəyir… amma bədəni buna güc tapmır…</p>
@@ -133,7 +168,7 @@
           </div>
           <div class="story-part">
             <h3 data-i18n="story.h3">Necə kömək etmək olar</h3>
-            <p data-i18n="story.p3">8 ildir ailəsi Bakıda müalicə üçün mübarizə aparır. Evlərini, var-dövlətlərini, əllərində nə varsa satıblar. Sadəcə bir arzuları qalıb: övladlarının yaşaması. Bu gün isə onların gücü tükənib və sizə üz tutublar. Sizin bir yardımınız bir ananın göz yaşını dayandıra, kiçik bir dəstəyiniz bir uşağa yenidən nəfəs verə bilər.</p>
+            <p data-i18n="story.p3">8 ildir ailəsi Bakıda müalicə üçün mübarizə aparır. Evlərini, var dövlətlərini, əllərində nə varsa satıblar. Sadəcə bir arzuları qalıb: övladlarının yaşaması. Bu gün isə onların gücü tükənib və sizə üz tutublar. Sizin bir yardımınız bir ananın göz yaşını dayandıra, kiçik bir dəstəyiniz bir uşağa yenidən nəfəs verə bilər.</p>
           </div>
         <a href="#donate" class="btn btn-primary">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4c-1.11 0-1.99.89-1.99 2L2 18c0 1.11.89 2 2 2h16c1.11 0 2-.89 2-2V6c0-1.11-.89-2-2-2zm0 14H4v-6h16v6zm0-10H4V6h16v2z"/></svg>
@@ -245,6 +280,6 @@
     <button class="lightbox-nav lightbox-next" type="button" id="lightboxNext" aria-label="Next">&#8250;</button>
   </div>
 
-  <script src="script.js?v=43"></script>
+  <script src="script.js?v=45"></script>
 </body>
 </html>
