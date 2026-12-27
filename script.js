@@ -1,0 +1,507 @@
+/* =================================================================
+   Allahverdi — charity site
+   Translations + lightbox + copy + gallery injection + animations
+================================================================= */
+
+// ---------- TRANSLATIONS ----------
+const I18N = {
+  az: {
+    "hero.title":        "Sizdən xahiş edirik: Allahverdinin yaşamasına kömək edin.",
+    "hero.badge":        "Təcili yardım kampaniyası",
+    "cta.donate":        "Yardım et",
+    "cta.story":         "Hekayəni oxu",
+    "cta.cards":         "Kartlara bax",
+    "cta.top":           "Yuxarı qalx",
+    "cta.whatsapp":      "WhatsApp ilə əlaqə",
+    "cta.docs":          "Sənədlərə bax",
+    "wa.bubble":         "Ailə ilə əlaqə saxla",
+
+    "story.title":       "Allahverdinin hekayəsi",
+    "story.quote": "Bu balaca uşaq hələ həyatın nə olduğunu belə tam anlamadan ölüm-qalım mübarizəsi verir…",
+    "story.h1": "Diaqnoz",
+    "story.p1": "Allahverdi Aplastik Anemiya xəstəliyindən əziyyət çəkir. Onun gözləri yaşamaq istəyir… amma bədəni buna güc tapmır…",
+    "story.h2": "Nə lazımdır",
+    "story.p2": "Həkimlər deyir ki, onun yaşaması üçün təcili sümük iliyi əməliyyatı lazımdır… Vaxt isə çox azdır…",
+    "story.h3": "Necə kömək etmək olar",
+    "story.p3": "8 ildir ailəsi Bakıda müalicə üçün mübarizə aparır. Evlərini, var-dövlətlərini, əllərində nə varsa satıblar. Sadəcə bir arzuları qalıb: övladlarının yaşaması. Bu gün isə onların gücü tükənib və sizə üz tutublar. Sizin bir yardımınız bir ananın göz yaşını dayandıra, kiçik bir dəstəyiniz bir uşağa yenidən nəfəs verə bilər.",
+
+    "condition.title":   "Tibbi Vəziyyət",
+    "condition.nameTitle": "Allahverdi",
+    "condition.name":  "Aplastik Anemiya.",
+    "condition.surgeryTitle": "Əməliyyat",
+    "condition.surgery": "Təcili sümük iliyi əməliyyatı.",
+
+    "gallery.title":     "Foto Qalereya",
+    "docs.title":        "Rəsmi Sənədlər",
+    "docs.caption":      "Böyütmək üçün şəklin üzərinə basın.",
+
+    "donate.caption":    "Xahiş edirik, biganə qalmayın. Hər köməyə görə minnətdarıq.",
+    "donate.copy":       "Kopyala",
+    "donate.copied":     "Kopyalandı",
+
+    "contact.cardTitle":     "Ailə",
+    "contact.address":       "Ünvan",
+    "contact.addressValue":  "Bakı şəhəri, Xəzər rayonu, Binə qəsəbəsi, Laçın tam orta məktəbinin yanı",
+    "contact.phone":         "Telefon",
+    "contact.verify":        "Məlumatın doğruluğunu yoxlamaq istəyən hər kəs ailə ilə birbaşa əlaqə saxlayaraq vəziyyəti araşdıra bilər.",
+
+    "footer.note":       "© 2026 Allahverdi",
+
+    "paid.daysLeft":     "{n} gün qalıb",
+    "paid.lastDay":      "Son gün"
+  },
+
+  tr: {
+    "hero.title":        "Sizden rica ediyoruz: Allahverdi'nin yaşamasına yardım edin.",
+    "hero.badge":        "Acil yardım kampanyası",
+    "cta.donate":        "Yardım et",
+    "cta.story":         "Hikayeyi oku",
+    "cta.cards":         "Kartlara bak",
+    "cta.top":           "Yukarı çık",
+    "cta.whatsapp":      "WhatsApp ile iletişim",
+    "cta.docs":          "Belgelere bak",
+    "wa.bubble":         "Aileyle iletişime geç",
+
+    "story.title":       "Allahverdi'nin hikayesi",
+    "story.quote": "Bu küçük çocuk daha hayatın ne olduğunu tam anlamadan ölüm kalım mücadelesi veriyor…",
+    "story.h1": "Teşhis",
+    "story.p1": "Allahverdi aplastik anemi hastalığıyla mücadele ediyor. Gözleri yaşamak istiyor… ama bedeni buna güç bulamıyor…",
+    "story.h2": "Ne gerekiyor",
+    "story.p2": "Doktorlar, yaşaması için acil kemik iliği ameliyatı gerektiğini söylüyor… Zaman ise çok az…",
+    "story.h3": "Nasıl yardım edilir",
+    "story.p3": "Ailesi 8 yıldır Bakü'de tedavi için mücadele ediyor. Evlerini, mal varlıklarını, ellerinde ne varsa sattılar. Tek bir dilekleri kaldı: evlatlarının yaşaması. Bugün güçleri tükendi ve size başvuruyorlar. Sizin bir yardımınız bir annenin gözyaşını dindirebilir, küçük bir desteğiniz bir çocuğa yeniden nefes olabilir.",
+
+    "condition.title":   "Tıbbi Durum",
+    "condition.nameTitle": "Allahverdi",
+    "condition.name":  "Aplastik anemi.",
+    "condition.surgeryTitle": "Ameliyat",
+    "condition.surgery": "Acil kemik iliği ameliyatı.",
+
+    "gallery.title":     "Fotoğraf Galerisi",
+    "docs.title":        "Resmi Belgeler",
+    "docs.caption":      "Büyütmek için görsele tıklayın.",
+
+    "donate.caption":    "Lütfen kayıtsız kalmayın. Her yardım için minnettarız.",
+    "donate.copy":       "Kopyala",
+    "donate.copied":     "Kopyalandı",
+
+    "contact.cardTitle":     "Aile",
+    "contact.address":       "Adres",
+    "contact.addressValue":  "Bakü, Xəzər ilçesi, Binə kasabası, Laçın ortaokulunun yanı",
+    "contact.phone":         "Telefon",
+    "contact.verify":        "Bilginin doğruluğunu kontrol etmek isteyen herkes aileyle doğrudan iletişime geçerek durumu araştırabilir.",
+
+    "footer.note":       "© 2026 Allahverdi",
+
+    "paid.daysLeft":     "{n} gün kaldı",
+    "paid.lastDay":      "Son gün"
+  },
+
+  ru: {
+    "hero.title":        "Просим вас: помогите Аллахверди выжить.",
+    "hero.badge":        "Срочная кампания помощи",
+    "cta.donate":        "Помочь",
+    "cta.story":         "Читать историю",
+    "cta.cards":         "Посмотреть карты",
+    "cta.top":           "Наверх",
+    "cta.whatsapp":      "Написать в WhatsApp",
+    "cta.docs":          "Посмотреть документы",
+    "wa.bubble":         "Связаться с семьёй",
+
+    "story.title":       "История Аллахверди",
+    "story.quote": "Этот маленький ребёнок, ещё не успев понять, что такое жизнь, борется за неё…",
+    "story.h1": "Диагноз",
+    "story.p1": "Диагноз Аллахверди — апластическая анемия. Глаза ребёнка хотят жить… но у организма не хватает сил…",
+    "story.h2": "Что нужно",
+    "story.p2": "Врачи говорят, что ради спасения жизни срочно нужна операция на костном мозге… А времени очень мало…",
+    "story.h3": "Как помочь",
+    "story.p3": "Уже 8 лет семья борется за лечение в Баку. Они продали дом, имущество — всё, что у них было. Осталась одна мечта: чтобы их ребёнок жил. Сегодня их силы на исходе, и они обращаются к вам. Ваша помощь может остановить слёзы матери, а даже небольшая поддержка — снова дать ребёнку дышать.",
+
+    "condition.title":   "Медицинское состояние",
+    "condition.nameTitle": "Аллахверди",
+    "condition.name":  "Апластическая анемия.",
+    "condition.surgeryTitle": "Операция",
+    "condition.surgery": "Срочная операция на костном мозге.",
+
+    "gallery.title":     "Фотогалерея",
+    "docs.title":        "Официальные документы",
+    "docs.caption":      "Нажмите на изображение, чтобы увеличить.",
+
+    "donate.caption":    "Пожалуйста, не оставайтесь равнодушными. Благодарим за любую помощь.",
+    "donate.copy":       "Копировать",
+    "donate.copied":     "Скопировано",
+
+    "contact.cardTitle":     "Семья",
+    "contact.address":       "Адрес",
+    "contact.addressValue":  "г. Баку, Хазарский район, пос. Бина, рядом со средней школой «Лачин»",
+    "contact.phone":         "Телефон",
+    "contact.verify":        "Каждый, кто хочет проверить достоверность информации, может связаться с семьёй напрямую.",
+
+    "footer.note":       "© 2026 Аллахверди",
+
+    "paid.daysLeft":     "Осталось дней: {n}",
+    "paid.lastDay":      "Последний день"
+  },
+
+  en: {
+    "hero.title":        "We are asking you: please help Allahverdi live.",
+    "hero.badge":        "Urgent fundraising campaign",
+    "cta.donate":        "Donate",
+    "cta.story":         "Read the story",
+    "cta.cards":         "View cards",
+    "cta.top":           "Back to top",
+    "cta.whatsapp":      "Contact on WhatsApp",
+    "cta.docs":          "View documents",
+    "wa.bubble":         "Contact the family",
+
+    "story.title":       "Allahverdi's Story",
+    "story.quote": "This little child is fighting for life before even fully understanding what life is…",
+    "story.h1": "Diagnosis",
+    "story.p1": "Allahverdi suffers from aplastic anemia. Those eyes want to live… but the body cannot find the strength…",
+    "story.h2": "What is needed",
+    "story.p2": "Doctors say an urgent bone marrow operation is needed for the child to survive… and there is very little time…",
+    "story.h3": "How to help",
+    "story.p3": "For 8 years the family has been fighting for treatment in Baku. They have sold their home, their belongings, everything they had. Only one wish remains: for their child to live. Today their strength has run out and they are turning to you. Your help can stop a mother's tears, and even a small gift can help a child breathe again.",
+
+    "condition.title":   "Medical Condition",
+    "condition.nameTitle": "Allahverdi",
+    "condition.name":  "Aplastic anemia.",
+    "condition.surgeryTitle": "Operation",
+    "condition.surgery": "Urgent bone marrow operation.",
+
+    "gallery.title":     "Photo Gallery",
+    "docs.title":        "Official Documents",
+    "docs.caption":      "Click the image to enlarge.",
+
+    "donate.caption":    "Please do not stay indifferent. We are grateful for any help.",
+    "donate.copy":       "Copy",
+    "donate.copied":     "Copied",
+
+    "contact.cardTitle":     "Family",
+    "contact.address":       "Address",
+    "contact.addressValue":  "Baku, Khazar district, Bina settlement, next to Lachin secondary school",
+    "contact.phone":         "Phone",
+    "contact.verify":        "Anyone who wants to verify the information can contact the family directly.",
+
+    "footer.note":       "© 2026 Allahverdi",
+
+    "paid.daysLeft":     "{n} days left",
+    "paid.lastDay":      "Last day"
+  }
+};
+
+// ---------- LANGUAGE SWITCHING ----------
+const SUPPORTED = ["az", "tr", "ru", "en"];
+const DEFAULT_LANG = "az";
+
+function getStoredLang() {
+  const stored = localStorage.getItem("lang");
+  return SUPPORTED.includes(stored) ? stored : DEFAULT_LANG;
+}
+
+function applyLang(lang) {
+  const dict = I18N[lang];
+  if (!dict) return;
+
+  document.documentElement.lang = lang;
+  localStorage.setItem("lang", lang);
+
+  // Update all i18n nodes
+  document.querySelectorAll("[data-i18n]").forEach((el) => {
+    const key = el.getAttribute("data-i18n");
+    if (dict[key] !== undefined) {
+      el.innerHTML = dict[key];
+    }
+  });
+
+  renderPaidChip(dict);
+
+  // Toggle active state on language buttons
+  document.querySelectorAll(".lang-btn").forEach((btn) => {
+    btn.classList.toggle("active", btn.dataset.lang === lang);
+  });
+}
+
+function initLangSwitcher() {
+  document.querySelectorAll(".lang-btn").forEach((btn) => {
+    btn.addEventListener("click", () => applyLang(btn.dataset.lang));
+  });
+}
+
+// ---------- PAID DAYS LEFT ----------
+// Neutral billing marker in the hero corner; PAID_UNTIL is set by the gate in <head>.
+function renderPaidChip(dict) {
+  const chip = document.getElementById("paidChip");
+  if (!chip || !(window.PAID_UNTIL instanceof Date)) return;
+
+  const days = Math.ceil((window.PAID_UNTIL - Date.now()) / 86400000);
+  if (days <= 0) { chip.hidden = true; return; }
+
+  const label = days === 1 ? dict["paid.lastDay"] : dict["paid.daysLeft"].replace("{n}", days);
+  chip.textContent = days;
+  chip.setAttribute("aria-label", label);
+  chip.title = label;
+  chip.classList.toggle("is-soon", days <= 3);
+  chip.hidden = false;
+}
+
+// ---------- GALLERY & DOCS INJECTION ----------
+const PHOTOS = Array.from({ length: 5 }, (_, i) => `images/photo-${i + 2}.jpg`);
+const DOCS   = Array.from({ length: 0 }, (_, i) => `images/doc-${i + 1}.jpg`);
+
+// Fixed album tilts (degrees) so the layout is the same on every visit.
+const TILTS = [-1.6, 1.2, -0.6, 1.5, -1.1, 0.7, -1.4, 0.9, -0.4];
+
+// Make a clickable tile reachable and openable from the keyboard too.
+function makeOpenable(el, open) {
+  el.tabIndex = 0;
+  el.setAttribute("role", "button");
+  el.addEventListener("click", open);
+  el.addEventListener("keydown", (e) => {
+    if (e.key === "Enter" || e.key === " ") {
+      e.preventDefault();
+      open();
+    }
+  });
+}
+
+function buildGallery() {
+  const grid = document.getElementById("galleryGrid");
+  if (!PHOTOS.length) { document.getElementById("gallery").hidden = true; return; }
+  PHOTOS.forEach((src, idx) => {
+    const div = document.createElement("div");
+    div.className = "gallery-item";
+    div.style.setProperty("--tilt", `${TILTS[idx % TILTS.length]}deg`);
+    div.innerHTML = `<img src="${src}" alt="Allahverdi, foto ${idx + 1}" loading="lazy" />`;
+    makeOpenable(div, () => openLightbox(PHOTOS, idx));
+    grid.appendChild(div);
+  });
+}
+
+function buildDocs() {
+  const grid = document.getElementById("docsGrid");
+  if (!DOCS.length) {
+    document.getElementById("documents").hidden = true;
+    document.querySelectorAll('a[href="#documents"]').forEach((a) => a.remove());
+    return;
+  }
+  DOCS.forEach((src, idx) => {
+    const div = document.createElement("div");
+    div.className = "doc-item";
+    div.innerHTML = `<img src="${src}" alt="Sənəd ${idx + 1}" loading="lazy" />`;
+    makeOpenable(div, () => openLightbox(DOCS, idx));
+    grid.appendChild(div);
+  });
+}
+
+// ---------- LIGHTBOX ----------
+const lightbox     = document.getElementById("lightbox");
+const lightboxImg  = document.getElementById("lightboxImg");
+const lightboxClose= document.getElementById("lightboxClose");
+const lightboxPrev = document.getElementById("lightboxPrev");
+const lightboxNext = document.getElementById("lightboxNext");
+
+let lbList = [];
+let lbIndex = 0;
+// Track whether we've pushed a history entry for the open lightbox so the
+// phone BACK button just closes the lightbox instead of leaving the site.
+let lbStatePushed = false;
+
+function openLightbox(list, idx) {
+  lbList = list;
+  lbIndex = idx;
+  lightboxImg.src = list[idx];
+  lightbox.classList.add("open");
+  lightbox.setAttribute("aria-hidden", "false");
+  document.body.style.overflow = "hidden";
+
+  // Push one history entry per open; navigation between photos shares it.
+  if (!lbStatePushed) {
+    history.pushState({ lightbox: true }, "");
+    lbStatePushed = true;
+  }
+}
+
+// fromPopstate=true means the browser has already popped the history entry
+// (user pressed BACK / swiped back), so we must NOT call history.back() again.
+function closeLightbox(fromPopstate) {
+  lightbox.classList.remove("open");
+  lightbox.setAttribute("aria-hidden", "true");
+  document.body.style.overflow = "";
+
+  if (lbStatePushed && !fromPopstate) {
+    lbStatePushed = false;
+    history.back();
+  } else {
+    lbStatePushed = false;
+  }
+}
+
+function navLightbox(delta) {
+  if (!lbList.length) return;
+  lbIndex = (lbIndex + delta + lbList.length) % lbList.length;
+  lightboxImg.src = lbList[lbIndex];
+}
+
+function initLightbox() {
+  lightboxClose.addEventListener("click", () => closeLightbox(false));
+  lightboxPrev.addEventListener("click", () => navLightbox(-1));
+  lightboxNext.addEventListener("click", () => navLightbox(1));
+
+  // Click outside image closes
+  lightbox.addEventListener("click", (e) => {
+    if (e.target === lightbox) closeLightbox(false);
+  });
+
+  // Keyboard navigation
+  document.addEventListener("keydown", (e) => {
+    if (!lightbox.classList.contains("open")) return;
+    if (e.key === "Escape")      closeLightbox(false);
+    if (e.key === "ArrowLeft")   navLightbox(-1);
+    if (e.key === "ArrowRight")  navLightbox(1);
+  });
+
+  // Phone BACK button / browser back closes the lightbox instead of the site.
+  window.addEventListener("popstate", () => {
+    if (lightbox.classList.contains("open")) closeLightbox(true);
+  });
+}
+
+// ---------- COPY-TO-CLIPBOARD ----------
+async function copyToClipboard(text) {
+  try {
+    await navigator.clipboard.writeText(text);
+    return true;
+  } catch {
+    // Fallback for older browsers / non-secure contexts
+    const ta = document.createElement("textarea");
+    ta.value = text;
+    ta.style.position = "fixed";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    let ok = false;
+    try { ok = document.execCommand("copy"); } catch (_) {}
+    document.body.removeChild(ta);
+    return ok;
+  }
+}
+
+function initCopyButtons() {
+  document.querySelectorAll(".btn-copy").forEach((btn) => {
+    const labelEl = btn.querySelector(".btn-copy-label");
+    let revertTimer;
+
+    btn.addEventListener("click", async () => {
+      const num = btn.getAttribute("data-copy");
+      const ok = await copyToClipboard(num);
+      if (!ok) return;
+
+      // Swap label to "Kopyalandı" + green success state for ~2 seconds.
+      const dict = I18N[getStoredLang()];
+      labelEl.textContent = dict["donate.copied"];
+      btn.classList.add("copied");
+
+      clearTimeout(revertTimer);
+      revertTimer = setTimeout(() => {
+        labelEl.textContent = I18N[getStoredLang()]["donate.copy"];
+        btn.classList.remove("copied");
+      }, 2000);
+    });
+  });
+}
+
+// ---------- STICKY DONATE BAR ----------
+// Button scrolls to the donation section; it is visible from the first screen
+// and hides only while the card list shows (as does the WhatsApp bubble,
+// so neither covers the cards).
+function initCardsFab() {
+  const fab = document.getElementById("cardsFab");
+  const bar = document.getElementById("donateBar");
+  if (!fab || !bar) return;
+
+  fab.addEventListener("click", () => {
+    const target = document.getElementById("donate");
+    if (!target) return;
+    target.scrollIntoView({ behavior: "smooth", block: "center" });
+  });
+
+  const donate = document.getElementById("donate");
+  if (!donate) {
+    bar.classList.add("visible");
+    return;
+  }
+
+  new IntersectionObserver(([entry]) => {
+    bar.classList.toggle("visible", !entry.isIntersecting);
+    document.body.classList.toggle("cards-in-view", entry.isIntersecting);
+  }, { threshold: 0.15 }).observe(donate);
+}
+
+// ---------- SCROLL HINT ----------
+// Once per visit: the page slides down a little and back, to show there is more below.
+// Skipped if the visitor already touched the page or prefers reduced motion.
+function initScrollNudge() {
+  if (location.hash || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  let touched = false;
+  const stop = () => { touched = true; };
+  ["pointerdown", "wheel", "touchstart", "keydown"].forEach((type) =>
+    window.addEventListener(type, stop, { once: true, passive: true }));
+  setTimeout(() => {
+    if (touched || window.scrollY > 10 || document.hidden) return;
+    // frame by frame: some phone browsers ignore native smooth scrolling
+    const t0 = performance.now();
+    const step = (now) => {
+      if (touched) return;
+      const k = Math.min((now - t0) / 1400, 1);
+      window.scrollTo({ top: Math.sin(k * Math.PI) * 140, behavior: "instant" });
+      if (k < 1) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  }, 2500);
+}
+
+// ---------- BACK TO TOP ----------
+// Appears once the reader is more than one screen down
+function initToTop() {
+  const btn = document.getElementById("toTop");
+  if (!btn) return;
+  // --p (0..1) fills the ring around the button as the page nears its end
+  const update = () => {
+    const max = document.documentElement.scrollHeight - window.innerHeight;
+    btn.style.setProperty("--p", max > 0 ? Math.min(1, window.scrollY / max) : 0);
+    btn.classList.toggle("visible", window.scrollY > window.innerHeight);
+  };
+  window.addEventListener("scroll", update, { passive: true });
+  update();
+  btn.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
+}
+
+// ---------- HERO TITLE ON TWO LINES ----------
+// Shrinks the headline until it fits two lines, whatever the width or language
+function fitTitle() {
+  const title = document.querySelector(".hero-title");
+  if (!title) return;
+  title.style.fontSize = "";
+  let size = parseFloat(getComputedStyle(title).fontSize);
+  const tooTall = () => title.offsetHeight > parseFloat(getComputedStyle(title).lineHeight) * 2 + 2;
+  while (size > 11 && tooTall()) title.style.fontSize = (size -= 0.5) + "px";
+}
+
+// ---------- INIT ----------
+// The only entrance motion is the hero headline, handled in CSS.
+document.addEventListener("DOMContentLoaded", () => {
+  buildGallery();
+  buildDocs();
+  initLangSwitcher();
+  initLightbox();
+  initToTop();
+  initScrollNudge();
+  fitTitle();
+  document.fonts.ready.then(fitTitle);
+  window.addEventListener("resize", fitTitle);
+  document.querySelectorAll(".lang-btn").forEach((b) => b.addEventListener("click", fitTitle));
+  initCopyButtons();
+  initCardsFab();
+  applyLang(getStoredLang());
+});
