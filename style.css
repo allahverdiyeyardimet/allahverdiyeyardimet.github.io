@@ -1719,3 +1719,4 @@ a.contact-tel, .donate-bar-text span { color: #ffc9a8; }
 .hero-v2 .hero-actions .btn-light svg { background: rgba(166, 61, 23, 0.1); }
 .hero-card-holder { display: block; font-size: 0.82rem; font-weight: 600; color: var(--text-soft); }
 .mom-name, .hero-card-holder { color: #a63d17; font-weight: 700; }
+.story-part .key { color: #a63d17; font-weight: 700; }

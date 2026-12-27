@@ -19,21 +19,21 @@ const I18N = {
     "story.title":       "Allahverdinin hekayəsi",
     "story.quote": "Bu balaca uşaq hələ həyatın nə olduğunu belə tam anlamadan ölüm qalım mübarizəsi verir…",
     "story.h1": "Diaqnoz",
-    "story.p1": "Allahverdi Aplastik Anemiya xəstəliyindən əziyyət çəkir. Onun gözləri yaşamaq istəyir… amma bədəni buna güc tapmır…",
-    "story.h2": "Nə lazımdır",
-    "story.p2": "Həkimlər deyir ki, onun yaşaması üçün təcili sümük iliyi əməliyyatı lazımdır… Vaxt isə çox azdır…",
+    "story.p1": "17.05.2016 doğumlu Allahverdi Rzalı <strong class='key'>aplastik anemiya</strong> xəstəliyindən əziyyət çəkir. 11.06.2026 tarixində İstanbulda, Anadolu Sağlık Mərkəzində ona qohum olmayan donordan (9/10 HLA uyğun) <strong class='key'>kök hüceyrə köçürülüb</strong>. Köçürmə xərclərini Azərbaycan Respublikasının Səhiyyə Nazirliyi qarşılayıb.",
+    "story.h2": "İndi nə lazımdır",
+    "story.p2": "04.08.2026 tarixində mədə bağırsaq sistemində <strong class='key'>GvHD</strong> (köçürülən toxumanın orqanizmə qarşı reaksiyası) şübhəsi ilə xəstəxanaya yatırılıb, 15.09.2026 tarixində ölkəyə qayıdıb. Şikayətlər davam edir, hesabata görə son bir ayda <strong class='key'>qanlı nəcis</strong> müşahidə olunub. Narkoz altında qastroskopiya və kolonoskopiya, biopsiya, kimerizm testi və müalicə planlaşdırılır. <strong class='key'>1 aylıq təxmini xərc 30 000 ABŞ dollarıdır</strong>.",
     "story.h3": "Necə kömək etmək olar",
-    "story.p3": "8 ildir ailəsi Bakıda müalicə üçün mübarizə aparır. Evlərini, var dövlətlərini, əllərində nə varsa satıblar. Sadəcə bir arzuları qalıb: övladlarının yaşaması. Bu gün isə onların gücü tükənib və sizə üz tutublar. Sizin bir yardımınız bir ananın göz yaşını dayandıra, kiçik bir dəstəyiniz bir uşağa yenidən nəfəs verə bilər.",
+    "story.p3": "8 ildir ailəsi onun müalicəsi üçün mübarizə aparır. Sadəcə bir arzuları qalıb: <strong class='key'>övladlarının yaşaması</strong>. Sizin bir yardımınız bir ananın göz yaşını dayandıra, kiçik bir dəstəyiniz <strong class='key'>bir uşağa yenidən nəfəs verə bilər</strong>.",
 
     "condition.title":   "Tibbi Vəziyyət",
     "condition.nameTitle": "Allahverdi",
-    "condition.name":  "Aplastik Anemiya.",
-    "condition.surgeryTitle": "Əməliyyat",
-    "condition.surgery": "Təcili sümük iliyi əməliyyatı.",
+    "condition.name":  "Doğum tarixi: 17.05.2016. Aplastik anemiya. 11.06.2026 tarixində kök hüceyrə köçürülüb. Mədə bağırsaq GvHD şübhəsi var.",
+    "condition.surgeryTitle": "Planlaşdırılan müalicə",
+    "condition.surgery": "Qastroskopiya, kolonoskopiya, biopsiya, kimerizm testi və müalicə, lazım gələrsə xəstəxanaya yatırılmaqla. 1 aylıq təxmini xərc: 30 000 ABŞ dolları.",
 
     "gallery.title":     "Foto Qalereya",
     "docs.title":        "Rəsmi Sənədlər",
-    "docs.caption":      "Böyütmək üçün şəklin üzərinə basın.",
+    "docs.caption":      "Anadolu Sağlık Mərkəzinin 05.11.2026 tarixli hesabatı və digər tibbi sənədlər. Böyütmək üçün şəklin üzərinə basın.",
 
     "donate.caption":    "Xahiş edirəm, biganə qalmayın. Hər köməyə görə minnətdaram.<br><strong class='mom-name'>Rzalı Gülayə</strong>, Allahverdinin anası",
     "donate.copy":       "Kopyala",
@@ -45,7 +45,7 @@ const I18N = {
     "contact.phone":         "Telefon",
     "contact.verify":        "Məlumatın doğruluğunu yoxlamaq istəyən hər kəs ailə ilə birbaşa əlaqə saxlayaraq vəziyyəti araşdıra bilər.",
 
-    "footer.note":       "© 2026 Allahverdi",
+    "footer.note":       "© 2026 Allahverdi Rzalı",
 
     "paid.daysLeft":     "{n} gün qalıb",
     "paid.lastDay":      "Son gün"
@@ -65,21 +65,21 @@ const I18N = {
     "story.title":       "Allahverdi'nin hikayesi",
     "story.quote": "Bu küçük çocuk daha hayatın ne olduğunu tam anlamadan ölüm kalım mücadelesi veriyor…",
     "story.h1": "Teşhis",
-    "story.p1": "Allahverdi aplastik anemi hastalığıyla mücadele ediyor. Gözleri yaşamak istiyor… ama bedeni buna güç bulamıyor…",
-    "story.h2": "Ne gerekiyor",
-    "story.p2": "Doktorlar, yaşaması için acil kemik iliği ameliyatı gerektiğini söylüyor… Zaman ise çok az…",
+    "story.p1": "17.05.2016 doğumlu Allahverdi Rzali <strong class='key'>aplastik anemi</strong> hastalığıyla mücadele ediyor. 11.06.2026 tarihinde İstanbul'da, Anadolu Sağlık Merkezi'nde akraba dışı donörden (9/10 HLA uyumlu) <strong class='key'>kök hücre nakli yapıldı</strong>. Nakil giderlerini Azerbaycan Cumhuriyeti Sağlık Bakanlığı karşıladı.",
+    "story.h2": "Şimdi ne gerekiyor",
+    "story.p2": "04.08.2026 tarihinde sindirim sisteminde <strong class='key'>GvHD</strong> (graft versus host hastalığı) ön tanısıyla hastaneye yatırıldı, 15.09.2026 tarihinde ülkesine döndü. Şikâyetleri sürüyor, rapora göre son bir ayda <strong class='key'>kanlı dışkılama</strong> görüldü. Anestezi altında gastroskopi ve kolonoskopi, biyopsi, kimerizm testi ve tedavi planlanıyor. <strong class='key'>1 aylık tahmini maliyet 30.000 ABD dolarıdır</strong>.",
     "story.h3": "Nasıl yardım edilir",
-    "story.p3": "Ailesi 8 yıldır Bakü'de tedavi için mücadele ediyor. Evlerini, mal varlıklarını, ellerinde ne varsa sattılar. Tek bir dilekleri kaldı: evlatlarının yaşaması. Bugün güçleri tükendi ve size başvuruyorlar. Sizin bir yardımınız bir annenin gözyaşını dindirebilir, küçük bir desteğiniz bir çocuğa yeniden nefes olabilir.",
+    "story.p3": "Ailesi 8 yıldır tedavisi için mücadele ediyor. Tek bir dilekleri kaldı: <strong class='key'>evlatlarının yaşaması</strong>. Sizin bir yardımınız bir annenin gözyaşını dindirebilir, küçük bir desteğiniz <strong class='key'>bir çocuğa yeniden nefes olabilir</strong>.",
 
     "condition.title":   "Tıbbi Durum",
     "condition.nameTitle": "Allahverdi",
-    "condition.name":  "Aplastik anemi.",
-    "condition.surgeryTitle": "Ameliyat",
-    "condition.surgery": "Acil kemik iliği ameliyatı.",
+    "condition.name":  "Doğum tarihi: 17.05.2016. Aplastik anemi. 11.06.2026 tarihinde kök hücre nakli yapıldı. Sindirim sistemi GvHD şüphesi var.",
+    "condition.surgeryTitle": "Planlanan tedavi",
+    "condition.surgery": "Gastroskopi, kolonoskopi, biyopsi, kimerizm testi ve tedavi, gerekirse hastaneye yatırılarak. 1 aylık tahmini maliyet: 30.000 ABD doları.",
 
     "gallery.title":     "Fotoğraf Galerisi",
     "docs.title":        "Resmi Belgeler",
-    "docs.caption":      "Büyütmek için görsele tıklayın.",
+    "docs.caption":      "Anadolu Sağlık Merkezi'nin 05.11.2026 tarihli raporu ve diğer tıbbi belgeler. Büyütmek için görsele tıklayın.",
 
     "donate.caption":    "Lütfen kayıtsız kalmayın. Her yardım için minnettarım.<br><strong class='mom-name'>Rzalı Gülayə</strong>, Allahverdi'nin annesi",
     "donate.copy":       "Kopyala",
@@ -91,7 +91,7 @@ const I18N = {
     "contact.phone":         "Telefon",
     "contact.verify":        "Bilginin doğruluğunu kontrol etmek isteyen herkes aileyle doğrudan iletişime geçerek durumu araştırabilir.",
 
-    "footer.note":       "© 2026 Allahverdi",
+    "footer.note":       "© 2026 Allahverdi Rzali",
 
     "paid.daysLeft":     "{n} gün kaldı",
     "paid.lastDay":      "Son gün"
@@ -111,21 +111,21 @@ const I18N = {
     "story.title":       "История Аллахверди",
     "story.quote": "Этот маленький ребёнок, ещё не успев понять, что такое жизнь, борется за неё…",
     "story.h1": "Диагноз",
-    "story.p1": "У Аллахверди апластическая анемия. Глаза ребёнка хотят жить… но у организма не хватает сил…",
-    "story.h2": "Что нужно",
-    "story.p2": "Врачи говорят, что ради спасения жизни срочно нужна операция на костном мозге… А времени очень мало…",
+    "story.p1": "Аллахверди Рзалы, дата рождения 17.05.2016, страдает <strong class='key'>апластической анемией</strong>. 11.06.2026 в Стамбуле, в медицинском центре Анадолу, проведена <strong class='key'>пересадка стволовых клеток</strong> от неродственного донора (совместимость HLA 9/10). Расходы на пересадку оплатило Министерство здравоохранения Азербайджанской Республики.",
+    "story.h2": "Что нужно сейчас",
+    "story.p2": "04.08.2026 ребёнка госпитализировали с подозрением на <strong class='key'>РТПХ</strong> (реакцию трансплантата против хозяина) желудочно кишечного тракта, 15.09.2026 семья вернулась на родину. Жалобы продолжаются, по отчёту за последний месяц отмечалась <strong class='key'>кровь в стуле</strong>. Запланированы гастроскопия и колоноскопия под наркозом, биопсия, тест на химеризм и лечение. <strong class='key'>Ориентировочная стоимость за 1 месяц: 30 000 долларов США</strong>.",
     "story.h3": "Как помочь",
-    "story.p3": "Уже 8 лет семья борется за лечение в Баку. Они продали дом, имущество, всё, что у них было. Осталась одна мечта: чтобы их ребёнок жил. Сегодня их силы на исходе, и они обращаются к вам. Ваша помощь может остановить слёзы матери, а даже небольшая поддержка может снова дать ребёнку дышать.",
+    "story.p3": "Уже 8 лет семья борется за лечение. Осталась одна мечта: <strong class='key'>чтобы их ребёнок жил</strong>. Ваша помощь может остановить слёзы матери, а даже небольшая поддержка может <strong class='key'>снова дать ребёнку дышать</strong>.",
 
     "condition.title":   "Медицинское состояние",
     "condition.nameTitle": "Аллахверди",
-    "condition.name":  "Апластическая анемия.",
-    "condition.surgeryTitle": "Операция",
-    "condition.surgery": "Срочная операция на костном мозге.",
+    "condition.name":  "Дата рождения: 17.05.2016. Апластическая анемия. 11.06.2026 проведена пересадка стволовых клеток. Есть подозрение на РТПХ желудочно кишечного тракта.",
+    "condition.surgeryTitle": "Планируемое лечение",
+    "condition.surgery": "Гастроскопия, колоноскопия, биопсия, тест на химеризм и лечение, при необходимости в стационаре. Ориентировочная стоимость за 1 месяц: 30 000 долларов США.",
 
     "gallery.title":     "Фотогалерея",
     "docs.title":        "Официальные документы",
-    "docs.caption":      "Нажмите на изображение, чтобы увеличить.",
+    "docs.caption":      "Отчёт медицинского центра Анадолу от 05.11.2026 и другие медицинские документы. Нажмите на изображение, чтобы увеличить.",
 
     "donate.caption":    "Пожалуйста, не оставайтесь равнодушными. Благодарю за любую помощь.<br><strong class='mom-name'>Рзалы Гюлая</strong>, мама Аллахверди",
     "donate.copy":       "Копировать",
@@ -137,7 +137,7 @@ const I18N = {
     "contact.phone":         "Телефон",
     "contact.verify":        "Каждый, кто хочет проверить достоверность информации, может связаться с семьёй напрямую.",
 
-    "footer.note":       "© 2026 Аллахверди",
+    "footer.note":       "© 2026 Аллахверди Рзалы",
 
     "paid.daysLeft":     "Осталось дней: {n}",
     "paid.lastDay":      "Последний день"
@@ -157,21 +157,21 @@ const I18N = {
     "story.title":       "Allahverdi's Story",
     "story.quote": "This little child is fighting for life before even fully understanding what life is…",
     "story.h1": "Diagnosis",
-    "story.p1": "Allahverdi suffers from aplastic anemia. Those eyes want to live… but the body cannot find the strength…",
-    "story.h2": "What is needed",
-    "story.p2": "Doctors say an urgent bone marrow operation is needed for the child to survive… and there is very little time…",
+    "story.p1": "Allahverdi Rzali, born on 17.05.2016, suffers from <strong class='key'>aplastic anemia</strong>. On 11.06.2026 he received a <strong class='key'>stem cell transplant</strong> from an unrelated donor (9/10 HLA match) at Anadolu Medical Center in Istanbul. The transplant costs were covered by the Ministry of Health of the Republic of Azerbaijan.",
+    "story.h2": "What is needed now",
+    "story.p2": "On 04.08.2026 he was hospitalised with suspected gastrointestinal <strong class='key'>GvHD</strong> (graft versus host disease), and on 15.09.2026 he returned home. His complaints continue, and according to the report there has been <strong class='key'>blood in his stool</strong> over the past month. Gastroscopy and colonoscopy under anaesthesia, biopsies, a chimerism test and treatment are planned. <strong class='key'>The estimated cost for 1 month is 30,000 US dollars</strong>.",
     "story.h3": "How to help",
-    "story.p3": "For 8 years the family has been fighting for treatment in Baku. They have sold their home, their belongings, everything they had. Only one wish remains: for their child to live. Today their strength has run out and they are turning to you. Your help can stop a mother's tears, and even a small gift can help a child breathe again.",
+    "story.p3": "For 8 years the family has been fighting for his treatment. Only one wish remains: <strong class='key'>for their child to live</strong>. Your help can stop a mother's tears, and even a small gift can <strong class='key'>help a child breathe again</strong>.",
 
     "condition.title":   "Medical Condition",
     "condition.nameTitle": "Allahverdi",
-    "condition.name":  "Aplastic anemia.",
-    "condition.surgeryTitle": "Operation",
-    "condition.surgery": "Urgent bone marrow operation.",
+    "condition.name":  "Date of birth: 17.05.2016. Aplastic anemia. Stem cell transplant on 11.06.2026. Suspected gastrointestinal GvHD.",
+    "condition.surgeryTitle": "Planned treatment",
+    "condition.surgery": "Gastroscopy, colonoscopy, biopsy, chimerism test and treatment, as an inpatient if needed. Estimated cost for 1 month: 30,000 US dollars.",
 
     "gallery.title":     "Photo Gallery",
     "docs.title":        "Official Documents",
-    "docs.caption":      "Click the image to enlarge.",
+    "docs.caption":      "Anadolu Medical Center report dated 05.11.2026 and other medical documents. Click the image to enlarge.",
 
     "donate.caption":    "Please do not stay indifferent. I am grateful for any help.<br><strong class='mom-name'>Gulaya Rzali</strong>, Allahverdi's mother",
     "donate.copy":       "Copy",
@@ -183,7 +183,7 @@ const I18N = {
     "contact.phone":         "Phone",
     "contact.verify":        "Anyone who wants to verify the information can contact the family directly.",
 
-    "footer.note":       "© 2026 Allahverdi",
+    "footer.note":       "© 2026 Allahverdi Rzali",
 
     "paid.daysLeft":     "{n} days left",
     "paid.lastDay":      "Last day"
@@ -247,7 +247,7 @@ function renderPaidChip(dict) {
 
 // ---------- GALLERY & DOCS INJECTION ----------
 const PHOTOS = Array.from({ length: 5 }, (_, i) => `images/photo-${i + 2}.jpg`);
-const DOCS   = Array.from({ length: 3 }, (_, i) => `images/doc-${i + 1}.jpg`);
+const DOCS   = Array.from({ length: 5 }, (_, i) => `images/doc-${i + 1}.jpg`);
 
 // Fixed album tilts (degrees) so the layout is the same on every visit.
 const TILTS = [-1.6, 1.2, -0.6, 1.5, -1.1, 0.7, -1.4, 0.9, -0.4];
